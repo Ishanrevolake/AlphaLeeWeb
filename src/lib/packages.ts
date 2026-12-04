@@ -109,6 +109,8 @@ export const PACKAGES: PackageOption[] = [
     title: 'Package 1',
     subtitle: '1 Month',
     price: 'Rs. 33,500',
+    oldPriceText: 'Rs. 35,500',
+    strikeOldPrice: true,
     footerText: '+ High Attention',
     detailSubtitle: '1 month service - charged monthly. High attention package.',
     example: 'For maximum weekly accountability',
