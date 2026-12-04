@@ -14,10 +14,9 @@ import { PACKAGES } from "@/lib/packages";
 import { useFunnelStore } from "@/store/funnelStore";
 import { choosePackage } from "@/lib/onboardingDraft";
 
-const Q_AND_A_SERVICE_PACKAGE_IDS = new Set(["consult-inperson", "consult-online", "programme-review"]);
+const Q_AND_A_SERVICE_PACKAGE_IDS = new Set(["programme-review"]);
 
 const SERVICE_SECTIONS = [
-  { eyebrow: "Consultations", title: "One-On-One Fitness Consultations", description: "Need personalised guidance or want to discuss multiple aspects of your fitness journey? A consultation gives you dedicated time to discuss your goals, challenges, and questions while receiving recommendations specific to your situation. Choose between online or in-person support.", packageIds: ["consult-inperson", "consult-online"] },
   { eyebrow: "Training Programme Review", title: "Get Your Training Programme Professionally Assessed", description: "Already have a workout programme but want to know if it is structured correctly? Receive feedback on your current programme with recommendations to help improve your results.", packageIds: ["programme-review"] },
   { eyebrow: "Exercise Technique Review", title: "Improve Your Exercise Technique", description: "Get professional feedback on your lifting technique through video review. Whether you want to fix a specific movement or have multiple exercises assessed, choose the option that fits your needs.", packageIds: ["technique-single", "technique-full"] },
 ] as const;
