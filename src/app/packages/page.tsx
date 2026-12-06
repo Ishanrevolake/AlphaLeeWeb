@@ -9,9 +9,7 @@ import { PlanCard } from '@/components/ui/PlanCard';
 import { PACKAGES, PACKAGE_CATEGORIES, type PackageCategory } from '@/lib/packages';
 import { choosePackage } from '@/lib/onboardingDraft';
 
-const SERVICE_IDS = new Set([
-  'consult-inperson',
-  'consult-online',
+const ASK_ALPHA_SERVICE_IDS = new Set([
   'programme-review',
   'technique-single',
   'technique-full',
@@ -30,7 +28,7 @@ export default function PackagesPage() {
   const categoryPackages = activeCategory === 'All'
     ? PACKAGES
     : PACKAGES.filter(p => p.category === activeCategory);
-  const filteredPackages = categoryPackages.filter((pkg) => !SERVICE_IDS.has(pkg.id));
+  const filteredPackages = categoryPackages.filter((pkg) => !ASK_ALPHA_SERVICE_IDS.has(pkg.id));
 
   const startSignupForPackage = async (packageId: string) => {
     try {
